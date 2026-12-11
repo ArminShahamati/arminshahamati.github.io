@@ -17,7 +17,7 @@
 <section class="feature" aria-label="Introduction">
 <div class="portrait"><img src="assets/armin.webp" width="1122" height="1402" alt="Armin Shahamati" fetchpriority="high"></div>
 <div class="feature-copy"><div class="feature-role"><i></i>Software engineer</div><h2>Payment systems.<br><span>Applied AI.</span></h2>
-<p>I lead a 15-person engineering team at DealerWorks and founded ARSIN. I build the software behind a card payment and the agents that help people understand what happened to it.</p>
+<p>I lead a 15-person engineering team on the DealerWorks Payment System, which processes over $70 million a month for auto dealerships. I also founded ARSIN, whose development workflow uses 20 AI agents.</p>
 <a class="work-link" href="#work"><i aria-hidden="true"></i>Explore my work</a></div>
 <div class="edge" aria-hidden="true"></div>
 </section>
@@ -25,13 +25,14 @@
 </div>
 <section class="wrap work section" id="work"><div class="section-head"><h2>Selected work<span>.</span></h2><span class="section-meta">Payments / Applied AI</span></div>
 <article class="lead-project">
-<div class="project-intro"><p class="context">DealerWorks <span>/</span> Internal AI</p><h3>Mr. Chi</h3><p>A support ticket can touch a payment record, a code path and an Azure log. I built an agent that reads across all three so support can investigate a transaction without waiting for an engineer.</p><div class="tools">SQL <b>·</b> RAG <b>·</b> Anthropic <b>·</b> OpenAI</div>
+<div class="project-intro"><p class="context">DealerWorks <span>/</span> Payments</p><h3>DealerWorks Payment System</h3><p>I lead the architecture across online checkout, in-store terminals and self-service kiosks, and the integrations that post and reconcile payments with CDK, DealerTrack, Reynolds and Tekion.</p><div class="tools">C# <b>·</b> .NET <b>·</b> TypeScript <b>·</b> React <b>·</b> Adyen</div>
+<details class="support-note"><summary>Mr. Chi · Internal support assistant</summary><p>An internal assistant that helps staff investigate payment issues by checking transaction records, code paths and Azure logs.</p></details>
 </div>
-<div class="investigation"><div class="invest-head"><span>Inside an investigation</span><span>Illustrative case</span></div>
-<div class="steps" aria-label="Investigation stages"><a href="#stage-ticket" aria-current="step">Ticket</a><a href="#stage-evidence">Evidence</a><a href="#stage-finding">Finding</a></div>
-<section class="stage" id="stage-ticket"><div class="stage-icon caseicon" aria-hidden="true"><i></i></div><div><h4>“Is the terminal offline?”</h4><p>A support agent asks about a terminal that stopped responding after a transaction.</p></div></section>
-<section class="stage" id="stage-evidence"><div class="stage-icon pulseicon" aria-hidden="true"><i></i></div><div><h4>The last heartbeat.</h4><p>The device log shows a heartbeat at 10:14:30. The next expected signal is missing.</p></div></section>
-<section class="stage" id="stage-finding"><div class="stage-icon focusicon" aria-hidden="true"><i></i></div><div><h4>The cause is still open.</h4><p>The log tells us when contact stopped. A power or network check is needed to explain why.</p></div></section>
+<div class="investigation"><div class="invest-head"><span>Inside a payment</span><span>Illustrative example</span></div>
+<div class="steps" aria-label="Payment stages"><a href="#stage-checkout" aria-current="step">Checkout</a><a href="#stage-posting">Posting</a><a href="#stage-reconciliation">Reconciliation</a></div>
+<section class="stage" id="stage-checkout"><div class="stage-icon caseicon" aria-hidden="true"><i></i></div><div><h4>A $240.00 approval.</h4><p>Invoice #1042 is paid by card. The $240.00 charge is approved at checkout.</p></div></section>
+<section class="stage" id="stage-posting"><div class="stage-icon pulseicon" aria-hidden="true"><i></i></div><div><h4>Posted for $240.00.</h4><p>The payment posts to invoice #1042 in the dealership’s management system. A failed posting is retried on its own, without touching the card charge.</p></div></section>
+<section class="stage" id="stage-reconciliation"><div class="stage-icon focusicon" aria-hidden="true"><i></i></div><div><h4>A $0.00 difference.</h4><p>Reconciliation compares the card record with the posted record on invoice #1042 and shows a $0.00 difference between the two.</p></div></section>
 </div></article>
 <div class="pair">
 <article class="project-card"><div class="artboard speech" aria-hidden="true"><div class="signal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="signal-line"></span></div>
